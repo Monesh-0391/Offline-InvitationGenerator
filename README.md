@@ -1,0 +1,2 @@
+# Offline-InvitationGenerator
+Works offline
